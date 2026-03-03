@@ -1,0 +1,20 @@
+# Ignore raw sequencing and large files
+bam/
+raw_data/
+trimmed/
+star_index/
+reference/
+qc/
+SRR975589/
+*.fastq
+*.bam
+*.sra
+
+# R session files
+.RData
+.Rhistory
+Rplots.pdf
+
+# Temporary files
+*.log
+*.tmp
