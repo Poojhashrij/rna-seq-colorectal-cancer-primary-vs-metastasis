@@ -1,4 +1,4 @@
-# rna-seq-colorectal-cancer-primary-vs-RNA-Seq Differential Gene Expression Analysis of Primary and Metastatic Colorectal Cancer (Homo sapiens)
+# Bulk-rna-seq-colorectal-cancer-primary-vs-RNA-Seq Differential Gene Expression Analysis of Primary and Metastatic Colorectal Cancer (Homo sapiens)
 📌 Project Overview
 
 This project presents a complete end-to-end RNA-Seq analysis workflow for identifying differentially expressed genes (DEGs) between primary and metastatic colorectal cancer (CRC) samples.
